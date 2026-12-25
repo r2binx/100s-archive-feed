@@ -36,8 +36,23 @@
     <itunes:keywords>tagesschau in 100 Sekunden</itunes:keywords>
     <itunes:summary>Der tagesschau-Nachrichtenüberblick in 100 Sekunden als Audio-Podcast</itunes:summary>
     <itunes:explicit>no</itunes:explicit>
-    <pubDate>Fri, 25 Dec 2026 12:00:42 +0000</pubDate>
-    <lastBuildDate>Fri, 25 Dec 2026 12:00:42 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 19:41:26 +0000</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:41:26 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-25T19:48 - tagesschau in 100 Sekunden</title>
+      <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677632.html</link>
+      <description>tagesschau in 100 Sekunden vom 2026-12-25 um 19:48 Uhr</description>
+      <pubDate>Fri, 25 Dec 2026 19:48:00 +0100</pubDate>
+      <enclosure url="https://tagesschau-podcast.ard-mcdn.de/audio/2026/1225/AU-20261225-1947-5900.mp3" type="audio/mpeg" length="2407819"></enclosure>
+      <guid isPermaLink="false">6a157b18-f0a4-40b3-833f-c0468bac3377</guid>
+      <dc:date>2026-12-25T18:48:00Z</dc:date>
+      <content:encoded>&lt;p&gt;tagesschau in 100 Sekunden vom 2026-12-25 um 19:48 Uhr&lt;br /&gt;&lt;a href="https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677632.html"&gt;https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677632.html&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <itunes:duration>00:02:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://images.tagesschau.de/image/b6d58cc5-0802-467d-a65f-4d3a951b0618/AAABmQ5lnas/AAABnSStX0g/1x1-big/podcast-tagesschau-100-sekunden-100.jpg?overlay=4b852895-4b65-4038-87ff-8b7536238128&amp;overlayModificationDate=AAABl3iUYys&amp;width=3000"></itunes:image>
+      <itunes:summary>tagesschau in 100 Sekunden vom 2026-12-25 um 19:48 Uhr</itunes:summary>
+    </item>
     <item>
       <title>2026-12-25T09:51 - tagesschau in 100 Sekunden</title>
       <link>https://www.tagesschau.de/tagesschau_in_100_sekunden/audio-3677076.html</link>
